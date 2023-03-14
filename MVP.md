@@ -9,3 +9,4 @@ MVP des Servers:
 - Spieler sollen sich in einer Liste sehen können
 - Auto matchmaking (not skillbased yet)
 - jeder Spieler hat Skillpunkte die Serverside gespeichert werden
+

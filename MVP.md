@@ -6,7 +6,11 @@ Ein RTS (Real-Time Strategy) Autobattler Game ist ein Videospiel, das Elemente v
 MVP des Servers:
 
 #1 Form
-- Spieler sollen sich in einer Liste sehen können
 - Auto matchmaking (not skillbased yet)
 - jeder Spieler hat Skillpunkte die Serverside gespeichert werden
+
+MVP des Games:
+
+#1 Form
+- Spieler sollen sich in einer Liste sehen können
 
